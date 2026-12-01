@@ -1,0 +1,30 @@
+# ===== Compilación de Visual Studio (mandato: excluir /bin y /obj) =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# ===== Carpeta oculta de Visual Studio (caché, Copilot, slnx.sqlite) =====
+.vs/
+
+# ===== Paquetes NuGet (EntityFramework se restaura solo al compilar) =====
+packages/
+*.nupkg
+!packages.config
+
+# ===== Archivos personales del usuario =====
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===== Archivos temporales =====
+*.cache
+*.log
+*.tmp
+
+# ===== Bases de datos locales (la BD se crea con Update-Database) =====
+*.mdf
+*.ldf
